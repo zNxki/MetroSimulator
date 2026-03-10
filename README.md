@@ -12,6 +12,8 @@
 
 MetroSim simulates a metro network with **5 animated train lines**, **7 trains**, **6 traffic lights**, and **17 named stations** — all running on a 500ms Swing timer. Trains follow circular predefined paths, stop automatically when a collision is detected, and traffic lights cycle through green/red states at configurable intervals.
 
+![Metro Simulator](./screenshots/metro_simulator.png)
+
 ---
 
 ## ✨ Features
